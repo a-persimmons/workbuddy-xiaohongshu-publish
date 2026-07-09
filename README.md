@@ -4,6 +4,16 @@
 
 > 适用平台：macOS（本地 Chrome 驱动网页版小红书）。基于 [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp)（Go 二进制 + rod/本地 Chrome）。
 
+## 一键安装（提示词）
+
+在 WorkBuddy 对话里直接发这句话，即可自动把技能克隆安装到 `~/.workbuddy/skills/`：
+
+```
+帮我把 GitHub 上的 xiaohongshu-publish 技能安装到我的 WorkBuddy：https://github.com/a-persimmons/workbuddy-xiaohongshu-publish
+```
+
+> 安装完成后，下次直接说「把 XXX 发到小红书」就会自动调用本技能。
+
 ## 它能做什么
 
 - 从带分节注释的 HTML（如官方《10 个上手技巧》）**自动提取文案并保留官方配图**
